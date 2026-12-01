@@ -43,7 +43,7 @@ bash ./run.sh
 ## Расписание
 
 ```cron
-0 3 * * *
+0 3 * * * /bin/bash "$HOME/pm07/run.sh" >> "$HOME/pm07/logs/cron.log" 2>&1
 ```
 
 Запуск от учетной записи student.
