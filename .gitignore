@@ -1,0 +1,7 @@
+auth/
+config.env
+logs/
+backups/
+out/
+manual.sql
+~$*
